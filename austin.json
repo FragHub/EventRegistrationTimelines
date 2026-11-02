@@ -169,7 +169,8 @@
     },
     {
         "team_name": "100 Thieves Roobet",
-        "payment_timestamp": "Oct 8, 2026, 8:27:17 AM EDT"
+        "payment_timestamp": "Oct 8, 2026, 8:27:17 AM EDT",
+        "withdrawn": true
     },
     {
         "team_name": "Pixelation",
