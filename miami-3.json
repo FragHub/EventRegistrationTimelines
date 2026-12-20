@@ -1,1 +1,22 @@
-[]
+[
+    {
+        "team_name": "Chicken Coop",
+        "payment_timestamp": "Dec 19, 2026, 5:02:04 PM CST"
+    },
+    {
+        "team_name": "EMPIRE",
+        "payment_timestamp": "Dec 19, 2026, 5:02:31 PM CST"
+    },
+    {
+        "team_name": "Aura",
+        "payment_timestamp": "Jun 16, 2026 at 5:21:37 PM CDT"
+    },
+    {
+        "team_name": "Mayo Clinic",
+        "payment_timestamp": "Dec 19, 2026, 5:13:41 PM CST"
+    },
+    {
+        "team_name": "Mungy Inc.",
+        "payment_timestamp": "Dec 19, 2026, 5:16:04 PM CST"
+    }
+]
